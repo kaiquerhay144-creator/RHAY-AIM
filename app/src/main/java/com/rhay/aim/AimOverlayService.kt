@@ -94,7 +94,7 @@ class AimOverlayService : Service() {
                     cueX = -1f
                     cueY = -1f
                 }
-                overlay?.postInvalidate()
+                overlay?.invalidate()
             } catch (_: Exception) {
             } finally {
                 image?.close()
@@ -188,7 +188,7 @@ class AimOverlayService : Service() {
             setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
                 override fun onProgressChanged(seekBar: SeekBar?, value: Int, fromUser: Boolean) {
                     aimAngle = value.toFloat()
-                    overlay?.postInvalidate()
+                    overlay?.invalidate()
                 }
                 override fun onStartTrackingTouch(seekBar: SeekBar?) {}
                 override fun onStopTrackingTouch(seekBar: SeekBar?) {}
